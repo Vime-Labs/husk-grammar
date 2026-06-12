@@ -1,0 +1,36 @@
+{
+  "name": "husk-grammar",
+  "displayName": "Husk",
+  "description": "TextMate grammar for the Husk programming language",
+  "version": "0.1.0",
+  "publisher": "vime",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Vime-Labs/husk-grammar"
+  },
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.84.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "keywords": ["husk", "vime", "web", "grammar"],
+  "contributes": {
+    "languages": [
+      {
+        "id": "husk",
+        "aliases": ["Husk", "husk"],
+        "extensions": [".husk"],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "husk",
+        "scopeName": "source.husk",
+        "path": "./syntaxes/husk.tmLanguage.json"
+      }
+    ]
+  }
+}
